@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>✨ 温柔祝福 ✨</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+</head>
+<body>
+
+  <!-- 开场动画 -->
+  <div id="intro-overlay">
+    <canvas id="intro-canvas"></canvas>
+    <div class="intro-content">
+      <p class="intro-text">正在收集今天的好运</p>
+      <div class="intro-sparkle">✨</div>
+      <div class="intro-dots">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 多层Canvas -->
+  <canvas id="star-canvas"></canvas>
+  <canvas id="fog-canvas"></canvas>
+  <canvas id="meteor-canvas"></canvas>
+
+  <!-- 祝福文字容器 -->
+  <div id="blessings-container"></div>
+
+  <!-- 祝福按钮 -->
+  <button id="bless-btn" class="bless-btn" aria-label="领取今日祝福">
+    领取今日祝福 💗
+  </button>
+
+  <!-- 音乐开关 -->
+  <button id="music-btn" class="music-btn" aria-label="音乐开关">
+    <span class="music-icon">🎵</span>
+  </button>
+
+  <!-- 背景音乐 -->
+  <audio id="bgm" loop preload="auto">
+    <source src="assets/music/bgm.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
