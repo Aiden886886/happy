@@ -4,7 +4,7 @@
 
 ## 🌸 在线体验
 
-部署后访问：`https://你的用户名.github.io/Blessing-Web/`
+部署后访问：`https://你的用户名.github.io/happy/`
 
 ## 🎀 功能特色
 
